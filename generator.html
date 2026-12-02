@@ -1,0 +1,282 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Email Generator | Email Genius AI</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/generator.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+<header class="site-header">
+    <div class="container nav-wrap">
+
+        <a href="index.html" class="logo">
+            <span class="logo-mark">✉</span>
+            <span>Email<b>Genius</b> AI</span>
+        </a>
+
+        <nav class="main-nav" id="mainNav">
+            <a href="index.html">Home</a>
+            <a href="features.html">Features</a>
+            <a href="templates.html">Templates</a>
+            <a href="index.html#how-it-works">How It Works</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a href="login.html" class="btn btn-ghost">Login</a>
+            <a href="signup.html" class="btn btn-primary">Sign Up</a>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+        </div>
+
+    </div>
+</header>
+
+<main>
+
+    <section class="page-hero">
+        <div class="container">
+            <span class="eyebrow">AI Email Generator</span>
+
+            <h1>Create a professional email in seconds</h1>
+
+            <p>
+                Fill in the details, choose tone and length,
+                then generate your email.
+            </p>
+        </div>
+    </section>
+
+    <section>
+        <div class="container generator-layout">
+
+            <!-- EMAIL GENERATOR FORM -->
+
+            <form class="generator-form reveal-left" id="generatorForm">
+
+                <span class="tag purple"
+                      id="templateBadge"
+                      style="display:none;margin-bottom:14px">
+                </span>
+
+                <div class="field">
+                    <label>Email purpose</label>
+                    <input class="input"
+                           id="purpose"
+                           placeholder="e.g. Request a meeting">
+                </div>
+
+                <div class="field">
+                    <label>Recipient</label>
+                    <input class="input"
+                           id="recipient"
+                           placeholder="e.g. Mr. Sharma">
+                </div>
+
+                <div class="field">
+                    <label>Subject</label>
+                    <input class="input"
+                           id="subject"
+                           placeholder="e.g. Request to Schedule a Meeting">
+                </div>
+
+                <div class="field">
+                    <label>What do you want to communicate?</label>
+                    <textarea class="input"
+                              id="description"
+                              placeholder="Describe your message and required action…">
+                    </textarea>
+                </div>
+
+                <div class="field">
+                    <label>Category</label>
+
+                    <select class="input" id="category">
+                        <option value="job-application">Job Application</option>
+                        <option value="internship-request">Internship Request</option>
+                        <option value="leave-request">Leave Request</option>
+                        <option value="meeting-request">Meeting Request</option>
+                        <option value="business">Business Email</option>
+                        <option value="college-university">College & University</option>
+                        <option value="thank-you">Thank You</option>
+                        <option value="apology">Apology</option>
+                        <option value="follow-up">Follow-up</option>
+                        <option value="complaint">Complaint</option>
+                        <option value="resignation">Resignation</option>
+                        <option value="customer-support">Customer Support</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label>Tone</label>
+
+                    <div class="chip-group">
+                        <span class="chip active" data-group="tone" data-value="professional">Professional</span>
+                        <span class="chip" data-group="tone" data-value="formal">Formal</span>
+                        <span class="chip" data-group="tone" data-value="friendly">Friendly</span>
+                        <span class="chip" data-group="tone" data-value="casual">Casual</span>
+                        <span class="chip" data-group="tone" data-value="persuasive">Persuasive</span>
+                        <span class="chip" data-group="tone" data-value="polite">Polite</span>
+                        <span class="chip" data-group="tone" data-value="confident">Confident</span>
+                        <span class="chip" data-group="tone" data-value="apologetic">Apologetic</span>
+                    </div>
+                </div>
+
+                <div class="field">
+                    <label>Length</label>
+
+                    <div class="chip-group">
+                        <span class="chip" data-group="length" data-value="short">Short</span>
+                        <span class="chip active" data-group="length" data-value="medium">Medium</span>
+                        <span class="chip" data-group="length" data-value="detailed">Detailed</span>
+                    </div>
+                </div>
+
+                <button type="button"
+                        class="btn btn-primary btn-block"
+                        id="generateBtn">
+                    ✨ Generate Email
+                </button>
+
+            </form>
+
+            <!-- EMAIL EDITOR -->
+
+            <div class="editor-panel reveal">
+
+                <div class="editor-head">
+
+                    <h3>✉️ Email Editor</h3>
+
+                    <div class="editor-actions">
+
+                        <button type="button" class="btn btn-sm btn-outline" id="copyBtn">
+                            Copy
+                        </button>
+
+                        <button type="button" class="btn btn-sm btn-outline" id="regenerateBtn">
+                            Regenerate
+                        </button>
+
+                        <button type="button" class="btn btn-sm btn-outline" id="clearBtn">
+                            Clear
+                        </button>
+
+                        <button type="button" class="btn btn-sm btn-outline" id="saveDraftBtn">
+                            Save Draft
+                        </button>
+
+                        <button type="button" class="btn btn-sm btn-primary" id="downloadBtn">
+                            Download TXT
+                        </button>
+
+                    </div>
+                </div>
+
+                <div class="empty-state" id="editorEmpty">
+                    <div>
+                        <div style="font-size:3rem">✉️</div>
+
+                        <h3>Your generated email will appear here</h3>
+
+                        <p>Complete the form and click Generate Email.</p>
+                    </div>
+                </div>
+
+                <textarea id="emailOutput"
+                          placeholder="Your professional email will appear here…">
+                </textarea>
+
+                <div class="editor-meta" id="editorMeta" style="display:none">
+
+                    <span id="metaInfo"></span>
+
+                    <span>Demo generation — edit freely</span>
+
+                </div>
+
+                <div class="loading-overlay" id="loadingOverlay">
+                    <div style="text-align:center">
+                        <div class="loader"></div>
+                        <p style="margin-top:12px">Writing your email…</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer class="site-footer">
+
+    <div class="container footer-grid">
+
+        <div>
+            <a href="index.html" class="logo footer-logo">
+                <span class="logo-mark">✉</span>
+                <span>Email<b>Genius</b> AI</span>
+            </a>
+
+            <p>Write professional, polished and effective emails in seconds.</p>
+        </div>
+
+        <div>
+            <h4>Product</h4>
+            <a href="generator.html">Email Generator</a>
+            <a href="templates.html">Templates</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="pricing.html">Pricing</a>
+        </div>
+
+        <div>
+            <h4>Company</h4>
+            <a href="about.html">About Us</a>
+            <a href="features.html">Features</a>
+            <a href="contact.html">Contact</a>
+            <a href="index.html#faq">FAQ</a>
+        </div>
+
+        <div>
+            <h4>Account</h4>
+            <a href="login.html">Login</a>
+            <a href="signup.html">Create Account</a>
+            <a href="dashboard.html#settings">Settings</a>
+            <a href="dashboard.html#profile">Profile</a>
+        </div>
+
+    </div>
+
+    <div class="container footer-bottom">
+        <p>© 2026 Email Genius AI. All rights reserved.</p>
+        <p>Powered by Supabase</p>
+    </div>
+
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<!-- MAIN JAVASCRIPT -->
+
+<script src="js/main.js"></script>
+
+<!-- SUPABASE EMAIL GENERATOR MODULE -->
+
+<script type="module" src="js/generator.js"></script>
+
+</body>
+</html>

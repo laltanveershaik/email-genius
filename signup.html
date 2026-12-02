@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sign Up | Email Genius AI</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/generator.css">
+<link rel="stylesheet" href="css/dashboard.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<header class="site-header"><div class="container nav-wrap">
+<a href="index.html" class="logo"><span class="logo-mark">✉</span><span>Email<b>Genius</b> AI</span></a>
+<nav class="main-nav" id="mainNav">
+<a href="index.html">Home</a><a href="features.html">Features</a><a href="templates.html">Templates</a><a href="index.html#how-it-works">How It Works</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+</nav>
+<div class="nav-actions"><a href="login.html" class="btn btn-ghost">Login</a><a href="signup.html" class="btn btn-primary">Sign Up</a><button class="menu-toggle" id="menuToggle">☰</button></div>
+</div></header>
+<main>
+<section><div class="container hero-grid" style="padding:60px 0"><div class="reveal-left"><span class="eyebrow">Create account</span><h2>Start writing professional emails with <span class="grad-text">Email Genius AI</span></h2><p class="lead">Create your free demo account and explore the generator.</p><img src="https://picsum.photos/seed/egsignup/700/450" alt="Team collaboration" style="margin-top:25px"></div>
+<form class="form-card reveal" id="signupForm" novalidate><h2>Create Account</h2><div class="alert" id="authMsg"></div><div class="field"><label>Full name</label><input class="input" id="fullName" placeholder="Your full name"><span class="error">Please enter your full name.</span></div><div class="field"><label>Email address</label><input class="input" id="signupEmail" type="email" placeholder="you@example.com"><span class="error">Enter a valid email address.</span></div><div class="field"><label>Password</label><div class="password-wrap"><input class="input" id="signupPassword" type="password" placeholder="Create password"><button type="button" class="toggle-pass" data-target="signupPassword">Show</button></div><span class="error">Password must have at least 6 characters.</span></div><div class="field"><label>Confirm password</label><div class="password-wrap"><input class="input" id="confirmPassword" type="password" placeholder="Confirm password"><button type="button" class="toggle-pass" data-target="confirmPassword">Show</button></div><span class="error">Passwords do not match.</span></div><label class="check"><input type="checkbox" id="terms"> I agree to the Terms and Conditions.</label><button class="btn btn-primary btn-block">Create Account</button><p class="form-note" style="text-align:center;margin-top:16px">Already have an account? <a href="login.html" style="color:#a78bfa">Login</a></p></form></div></section></main>
+<footer class="site-footer"><div class="container footer-grid">
+<div><a href="index.html" class="logo footer-logo"><span class="logo-mark">✉</span><span>Email<b>Genius</b> AI</span></a><p>Write professional, polished and effective emails in seconds.</p></div>
+<div><h4>Product</h4><a href="generator.html">Email Generator</a><a href="templates.html">Templates</a><a href="dashboard.html">Dashboard</a><a href="pricing.html">Pricing</a></div>
+<div><h4>Company</h4><a href="about.html">About Us</a><a href="features.html">Features</a><a href="contact.html">Contact</a><a href="index.html#faq">FAQ</a></div>
+<div><h4>Account</h4><a href="login.html">Login</a><a href="signup.html">Create Account</a><a href="dashboard.html#settings">Settings</a><a href="dashboard.html#profile">Profile</a></div>
+</div><div class="container footer-bottom"><p>© 2026 Email Genius AI. All rights reserved.</p><p>Frontend demo — no data leaves your browser.</p></div></footer>
+<div class="toast" id="toast"></div>
+<script src="js/main.js"></script>
+<script type="module" src="js/auth.js"></script>
+</body></html>

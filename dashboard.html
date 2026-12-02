@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard | Email Genius AI</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/generator.css">
+<link rel="stylesheet" href="css/dashboard.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<header class="site-header"><div class="container nav-wrap">
+<a href="index.html" class="logo"><span class="logo-mark">✉</span><span>Email<b>Genius</b> AI</span></a>
+<nav class="main-nav" id="mainNav">
+<a href="index.html">Home</a><a href="features.html">Features</a><a href="templates.html">Templates</a><a href="index.html#how-it-works">How It Works</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+</nav>
+<div class="nav-actions"><a href="login.html" class="btn btn-ghost">Login</a><a href="signup.html" class="btn btn-primary">Sign Up</a><button class="menu-toggle" id="menuToggle">☰</button></div>
+</div></header>
+<main>
+<section><div class="container dash-layout">
+<aside class="dash-side"><a class="side-link active" href="#overview">📊 Overview</a><a class="side-link" href="generator.html">✨ Quick Generate</a><a class="side-link" href="#recent">🕒 Recent Emails</a><a class="side-link" href="#favorites">⭐ Favorites</a><a class="side-link" href="#profile">👤 Profile</a><a class="side-link" href="#settings">⚙️ Settings</a></aside>
+<div class="dash-main">
+<div class="dash-card welcome reveal"><h1>Welcome back, <span class="profile-name">Alex</span> 👋</h1><p>Ready to write your next professional email?</p><div class="hero-cta"><a class="btn btn-primary" href="generator.html">✨ Generate Email</a><a class="btn btn-ghost" href="templates.html">Browse Templates</a></div></div>
+<div class="dash-card reveal"><h3>⚡ Quick Generate Email</h3><form id="quickGenerate"><div class="field"><label>What do you need to write?</label><input class="input" id="quickPurpose" placeholder="e.g. Follow up on my job application"></div><button class="btn btn-primary">Start Generator</button></form></div>
+<div class="dash-card reveal" id="recent"><div class="dash-head"><h3>🕒 Recently Generated Emails</h3><a class="btn btn-sm btn-outline" href="generator.html">New Email</a></div><div id="recentEmails"></div></div>
+<div class="grid-3"><div class="dash-card reveal"><h3>📚 Saved Drafts</h3><div id="savedDrafts"></div></div><div class="dash-card reveal" id="favorites"><h3>⭐ Favorite Templates</h3><div id="favoriteList"></div></div><div class="dash-card reveal"><h3>🗂️ Categories</h3><div class="mail-row"><span>Job Application</span><span class="pill">Career</span></div><div class="mail-row"><span>Leave Request</span><span class="pill">Workplace</span></div><div class="mail-row"><span>Meeting Request</span><span class="pill">Business</span></div></div></div>
+<div class="dash-card reveal" id="profile"><div class="dash-head"><h3>👤 Profile</h3></div><div class="profile-row"><img src="https://picsum.photos/seed/egprofile/140/140" alt="Profile"><div><strong class="profile-name">Alex Morgan</strong><br><small id="profileEmail">alex@example.com</small><br><span class="tag purple">Free plan</span></div></div></div>
+<div class="dash-card reveal" id="settings"><div class="dash-head"><h3>⚙️ Settings</h3></div><form id="settingsForm"><div class="field"><label>Email signature</label><input class="input" id="signature" placeholder="Best regards, Alex Morgan"></div><div class="row-2"><div class="field"><label>Default tone</label><select class="input" id="defaultTone"><option>Professional</option><option>Formal</option><option>Friendly</option><option>Persuasive</option></select></div><label class="check" style="margin:0"><input type="checkbox" id="notifications"> Email tips and updates</label></div><button class="btn btn-primary">Save Settings</button></form></div>
+</div></div></section></main>
+<footer class="site-footer"><div class="container footer-grid">
+<div><a href="index.html" class="logo footer-logo"><span class="logo-mark">✉</span><span>Email<b>Genius</b> AI</span></a><p>Write professional, polished and effective emails in seconds.</p></div>
+<div><h4>Product</h4><a href="generator.html">Email Generator</a><a href="templates.html">Templates</a><a href="dashboard.html">Dashboard</a><a href="pricing.html">Pricing</a></div>
+<div><h4>Company</h4><a href="about.html">About Us</a><a href="features.html">Features</a><a href="contact.html">Contact</a><a href="index.html#faq">FAQ</a></div>
+<div><h4>Account</h4><a href="login.html">Login</a><a href="signup.html">Create Account</a><a href="dashboard.html#settings">Settings</a><a href="dashboard.html#profile">Profile</a></div>
+</div><div class="container footer-bottom"><p>© 2026 Email Genius AI. All rights reserved.</p><p>Frontend demo — no data leaves your browser.</p></div></footer>
+<div class="toast" id="toast"></div>
+<script src="js/main.js"></script>
+<script type="module" src="js/dashboard.js"></script>
+</body></html>
