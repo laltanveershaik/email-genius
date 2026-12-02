@@ -15,17 +15,21 @@ A modern, dark-themed web app that helps you write professional emails in second
 ### Email generator
 Fill in the form and choose a tone and length.
 
-![Generator](screenshots/generator-empty.png)
+<img width="1366" height="1000" alt="generator-empty" src="https://github.com/user-attachments/assets/0017dd16-383d-43b6-b43a-08bc13da2226" />
+
 
 Generated email, editable in the editor, with Copy, Regenerate, Clear, Save Draft and Download TXT.
 
-![Generator output](screenshots/generator-output.png)
+<img width="1366" height="1000" alt="generator-output" src="https://github.com/user-attachments/assets/8011e462-4b69-4c2e-a688-a589a34cf0e2" />
+)
 
 ### Templates
-![Templates](screenshots/templates.png)
+<img width="1366" height="800" alt="templates" src="https://github.com/user-attachments/assets/adf18822-dee7-4b7a-b505-cd4cfd093bd5" />
+
 
 ### Dashboard
-![Dashboard](screenshots/dashboard.png)
+<img width="1366" height="900" alt="dashboard" src="https://github.com/user-attachments/assets/aab91c5b-039e-4aaa-b27e-7bed2c5aecda" />
+
 
 ### Login and Sign up
 | Login | Sign up |
