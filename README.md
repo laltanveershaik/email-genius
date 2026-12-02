@@ -34,19 +34,22 @@ Generated email, editable in the editor, with Copy, Regenerate, Clear, Save Draf
 ### Login and Sign up
 | Login | Sign up |
 |-------|---------|
-| ![Login](screenshots/login.png) | ![Sign up](screenshots/signup.png) |
+| ![Login]<img width="1366" height="800" alt="login" src="https://github.com/user-attachments/assets/67bfc812-fb2d-4762-ba76-f8f861e9f0d1" />
+ | ![Sign up]<img width="1366" height="800" alt="signup" src="https://github.com/user-attachments/assets/5ba64725-a8e4-423a-9a57-e0b71abba632" />
+ |
 
 ### Other pages
 | Features | Pricing |
 |----------|---------|
-| ![Features](screenshots/features.png) | ![Pricing](screenshots/pricing.png) |
+| ![Features] | ![Pricing] |
 
 | About | Contact |
 |-------|---------|
-| ![About](screenshots/about.png) | ![Contact](screenshots/contact.png) |
+| ![About]( | ![Contact]) |
 
 ### Mobile
-<img src="screenshots/mobile-home.png" width="280" alt="Mobile home" />
+<img width="780" height="1688" alt="mobile-home" src="https://github.com/user-attachments/assets/c15ca785-3cc5-40ca-9dcc-020c57401692" />
+
 
 ---
 
